@@ -82,4 +82,4 @@ pixelssuite-converters-qa/
 ## Author
 
 **Kawya Jinasoma**, Computer Science student and aspiring QA Engineer
-GitHub: [@Kawya45](https://github.com/Kawya45) · LinkedIn: *add your link here*
+GitHub: [@Kawya45](https://github.com/Kawya45) .
